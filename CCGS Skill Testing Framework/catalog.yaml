@@ -68,6 +68,17 @@ skills:
     priority: critical
     category: review
 
+  - name: vertical-slice
+    spec: CCGS Skill Testing Framework/skills/gate/vertical-slice.md
+    last_static: ""
+    last_static_result: ""
+    last_spec: ""
+    last_spec_result: ""
+    last_category: ""
+    last_category_result: ""
+    priority: critical
+    category: gate
+
   # High — pipeline-critical skills
   - name: create-epics
     spec: CCGS Skill Testing Framework/skills/pipeline/create-epics.md

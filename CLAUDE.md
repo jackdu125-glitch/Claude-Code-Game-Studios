@@ -32,6 +32,8 @@ Each agent owns a specific domain, enforcing separation of concerns and quality.
 
 ## Collaboration Protocol
 
+Scope this protocol, engine selection, model tiers and review gates to this game studio project. Do not export them to unrelated projects or personal preferences.
+
 **User-driven collaboration, not autonomous execution.**
 Every task follows: **Question -> Options -> Decision -> Draft -> Approval**
 
